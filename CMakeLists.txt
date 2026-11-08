@@ -7,7 +7,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 # The exe builds straight into the plugin folder, because plugin.json names
 # it as runtime.program. Keep the ra9fael.shell convention.
-add_executable(port main.cpp)
+add_executable(port main.cpp port.rc)
 target_compile_definitions(port PRIVATE UNICODE _UNICODE NOMINMAX WIN32_LEAN_AND_MEAN)
 # iphlpapi: GetExtendedTcpTable / GetExtendedUdpTable. ws2_32: ntohs/htons.
 # ole32 + oleaut32 + wbemuuid: WMI (Win32_Process.CommandLine for
