@@ -2,7 +2,7 @@
 
 ```mermaid
 flowchart LR
-    A["Release 构建<br/>port.exe"] --> B["打包 4 个文件<br/>.wsplugin = zip"]
+    A["Release 构建<br/>port.exe"] --> B["打包 5 个文件<br/>.wsplugin = zip"]
     B --> C["SHA-256 校验"]
     C --> D["tag v&lt;ver&gt; + GitHub Release"]
     D --> E["用户安装<br/>本地安装 / 手动解包"]
@@ -30,6 +30,7 @@ cmake --build build
    - `plugin.json`
    - `port.exe`
    - `README.md`
+   - `README.en.md`
    - `LICENSE`
 3. 计算 SHA-256：`Get-FileHash dist\ra9fael.port-<ver>.wsplugin`
 
